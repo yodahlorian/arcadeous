@@ -1,10 +1,11 @@
 {
- "retired": 59,
+ "retired": 29,
  "history": [
   {
    "tag": "v0.11.22-beta",
-   "downloads": 2,
-   "retired": "2026-10-09 22:48:43"
+   "downloads": 1,
+   "retired": "2026-10-09 22:48:43",
+   "self_removed": 1
   },
   {
    "tag": "v0.11.24-beta",
@@ -18,148 +19,181 @@
   },
   {
    "tag": "v0.11.26-beta",
-   "downloads": 1,
-   "retired": "2026-10-26 16:41:38"
+   "downloads": 0,
+   "retired": "2026-10-26 16:41:38",
+   "self_removed": 1
   },
   {
    "tag": "v0.11.27-beta",
-   "downloads": 2,
-   "retired": "2026-10-26 21:06:04"
+   "downloads": 1,
+   "retired": "2026-10-26 21:06:04",
+   "self_removed": 1
   },
   {
    "tag": "v0.11.28-beta",
-   "downloads": 1,
-   "retired": "2026-10-29 09:57:38"
+   "downloads": 0,
+   "retired": "2026-10-29 09:57:38",
+   "self_removed": 1
   },
   {
    "tag": "v0.11.29-beta",
-   "downloads": 1,
-   "retired": "2026-10-29 10:18:21"
+   "downloads": 0,
+   "retired": "2026-10-29 10:18:21",
+   "self_removed": 1
   },
   {
    "tag": "v0.11.30-beta",
-   "downloads": 1,
-   "retired": "2026-10-29 10:44:20"
+   "downloads": 0,
+   "retired": "2026-10-29 10:44:20",
+   "self_removed": 1
   },
   {
    "tag": "v0.11.31-beta",
-   "downloads": 2,
-   "retired": "2026-10-29 11:31:04"
+   "downloads": 1,
+   "retired": "2026-10-29 11:31:04",
+   "self_removed": 1
   },
   {
    "tag": "v0.11.32-beta",
-   "downloads": 2,
-   "retired": "2026-10-29 12:55:37"
+   "downloads": 1,
+   "retired": "2026-10-29 12:55:37",
+   "self_removed": 1
   },
   {
    "tag": "v0.11.33-beta",
-   "downloads": 2,
-   "retired": "2026-10-29 18:23:31"
+   "downloads": 1,
+   "retired": "2026-10-29 18:23:31",
+   "self_removed": 1
   },
   {
    "tag": "v0.11.34-beta",
-   "downloads": 2,
-   "retired": "2026-10-29 19:04:04"
+   "downloads": 1,
+   "retired": "2026-10-29 19:04:04",
+   "self_removed": 1
   },
   {
    "tag": "v0.11.35-beta",
-   "downloads": 2,
-   "retired": "2026-10-29 23:22:38"
+   "downloads": 1,
+   "retired": "2026-10-29 23:22:38",
+   "self_removed": 1
   },
   {
    "tag": "v0.11.36-beta",
-   "downloads": 2,
-   "retired": "2026-10-30 08:26:45"
+   "downloads": 1,
+   "retired": "2026-10-30 08:26:45",
+   "self_removed": 1
   },
   {
    "tag": "v0.11.37-beta",
-   "downloads": 2,
-   "retired": "2026-10-30 10:30:18"
+   "downloads": 1,
+   "retired": "2026-10-30 10:30:18",
+   "self_removed": 1
   },
   {
    "tag": "v0.11.38-beta",
-   "downloads": 2,
-   "retired": "2026-10-30 12:16:43"
+   "downloads": 1,
+   "retired": "2026-10-30 12:16:43",
+   "self_removed": 1
   },
   {
    "tag": "v0.11.39-beta",
-   "downloads": 2,
-   "retired": "2026-10-30 13:13:33"
+   "downloads": 1,
+   "retired": "2026-10-30 13:13:33",
+   "self_removed": 1
   },
   {
    "tag": "v0.11.40-beta",
-   "downloads": 2,
-   "retired": "2026-10-30 13:33:44"
+   "downloads": 1,
+   "retired": "2026-10-30 13:33:44",
+   "self_removed": 1
   },
   {
    "tag": "v0.11.41-beta",
-   "downloads": 2,
-   "retired": "2026-10-30 17:32:23"
+   "downloads": 1,
+   "retired": "2026-10-30 17:32:23",
+   "self_removed": 1
   },
   {
    "tag": "v0.11.42-beta",
-   "downloads": 2,
-   "retired": "2026-10-30 18:43:36"
+   "downloads": 1,
+   "retired": "2026-10-30 18:43:36",
+   "self_removed": 1
   },
   {
    "tag": "v0.11.43-beta",
-   "downloads": 2,
-   "retired": "2026-10-31 10:17:23"
+   "downloads": 1,
+   "retired": "2026-10-31 10:17:23",
+   "self_removed": 1
   },
   {
    "tag": "v0.11.44-beta",
-   "downloads": 2,
-   "retired": "2026-10-31 11:04:42"
+   "downloads": 1,
+   "retired": "2026-10-31 11:04:42",
+   "self_removed": 1
   },
   {
    "tag": "v0.11.45-beta",
-   "downloads": 3,
-   "retired": "2026-10-31 11:35:47"
+   "downloads": 2,
+   "retired": "2026-10-31 11:35:47",
+   "self_removed": 1
   },
   {
    "tag": "v0.11.46-beta",
-   "downloads": 3,
-   "retired": "2026-10-31 12:06:30"
+   "downloads": 2,
+   "retired": "2026-10-31 12:06:30",
+   "self_removed": 1
   },
   {
    "tag": "v0.11.47-beta",
-   "downloads": 3,
-   "retired": "2026-11-02 14:41:21"
+   "downloads": 2,
+   "retired": "2026-11-02 14:41:21",
+   "self_removed": 1
   },
   {
    "tag": "v0.11.50-beta",
-   "downloads": 2,
-   "retired": "2026-11-02 15:01:27"
+   "downloads": 1,
+   "retired": "2026-11-02 15:01:27",
+   "self_removed": 1
   },
   {
    "tag": "v0.11.51-beta",
-   "downloads": 2,
-   "retired": "2026-11-03 11:48:31"
+   "downloads": 1,
+   "retired": "2026-11-03 11:48:31",
+   "self_removed": 1
   },
   {
    "tag": "v0.11.52-beta",
-   "downloads": 2,
-   "retired": "2026-11-03 12:53:38"
+   "downloads": 1,
+   "retired": "2026-11-03 12:53:38",
+   "self_removed": 1
   },
   {
    "tag": "v0.11.53-beta",
-   "downloads": 1,
-   "retired": "2026-11-03 15:17:03"
+   "downloads": 0,
+   "retired": "2026-11-03 15:17:03",
+   "self_removed": 1
   },
   {
    "tag": "v0.11.54-beta",
-   "downloads": 2,
-   "retired": "2026-11-03 21:46:38"
+   "downloads": 1,
+   "retired": "2026-11-03 21:46:38",
+   "self_removed": 1
   },
   {
    "tag": "v0.11.55-beta",
-   "downloads": 3,
-   "retired": "2026-11-09 15:10:14"
+   "downloads": 2,
+   "retired": "2026-11-09 15:10:14",
+   "self_removed": 1
   },
   {
    "tag": "v0.11.56-beta",
-   "downloads": 2,
-   "retired": "2026-11-25 20:41:55"
+   "downloads": 1,
+   "retired": "2026-11-25 20:41:55",
+   "self_removed": 1
   }
- ]
+ ],
+ "self": {
+  "v0.11.57-beta": 1
+ },
+ "note": "player downloads of earlier betas; our own upload-check downloads are excluded"
 }
