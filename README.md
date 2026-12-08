@@ -29,6 +29,22 @@ no installer.
 - Separate volume faders for music, machines and the room itself
 - Rent falls due every 30 days. That is the only way to lose
 
+## What changed in 0.11.58
+
+- **Renaming sticks.** Renaming your arcade on the computer no longer snaps back to Arcadeous.
+- **Locked means locked.** Decor patterns you have not unlocked are greyed out and cannot be picked.
+- **Look to use.** You use what you are looking at, not whatever happens to be nearby. A faint + marks the centre of the view.
+- **Fewer breakdowns.** Cabinets break down and jam less often, and the breakdown limit now survives saving and loading.
+- **Fair queues.** Customers queue in order, never past the line limit, and the change machine line moves much faster.
+- **Moving machines mid-day.** Customers no longer chase the change machine while you carry it.
+- **Straight back from a game.** Leaving a game is instant, and every customer is still where you left them.
+- **Clean screens.** Games no longer draw over the frame around their screen.
+- **Hours and deliveries.** Store hours sit under the OPEN sign, and your next delivery counts down on screen.
+- **Step-by-step first week.** The tutorial goes in order: a later step waits until the earlier ones are done.
+- **Steadier crowds.** Customers playing across the room no longer flicker their arms.
+- **Used cabinets in a crate.** A used cabinet arrives in a crate outside the front door. Click it to place the machine; if it will not fit where you try, it goes back in the crate.
+- **Clear doorway.** Machines can no longer be placed in front of the front door.
+
 ## What changed in 0.11.57
 
 - **Type with a controller.** Every text box (your arcade's name, order codes, the cloud save sign-in) opens an on-screen

@@ -1,5 +1,5 @@
 {
- "retired": 29,
+ "retired": 31,
  "history": [
   {
    "tag": "v0.11.22-beta",
@@ -190,10 +190,13 @@
    "downloads": 1,
    "retired": "2026-11-25 20:41:55",
    "self_removed": 1
+  },
+  {
+   "tag": "v0.11.57-beta",
+   "downloads": 2,
+   "retired": "2026-12-08 15:57:46"
   }
  ],
- "self": {
-  "v0.11.57-beta": 1
- },
+ "self": {},
  "note": "player downloads of earlier betas; our own upload-check downloads are excluded"
 }
